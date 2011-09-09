@@ -23,9 +23,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
 
 ##Usage:
-//include the meta box class file
-require_once("meta-box-class/my-meta-box-class.php");
-if (is_admin()){
+    //include the meta box class file
+    require_once("meta-box-class/my-meta-box-class.php");
+    if (is_admin()){
 	/* 
 	 * prefix of meta keys, optional
 	 * use underscore (_) at the beginning to make keys hidden, for example $prefix = '_ba_';
@@ -101,5 +101,5 @@ if (is_admin()){
 	 */
 	//Finish Meta Box Decleration
 	$my_meta->Finish();
-}
+    }
 
