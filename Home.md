@@ -10,30 +10,30 @@
 
 ##Usage:
     
-    [Simple Demo metabox usage](https://github.com/bainternet/My-Meta-Box/wiki/Useage)
+[Simple Demo metabox usage](https://github.com/bainternet/My-Meta-Box/wiki/Useage)
 
-	#Fields:
-	[Input Field]
-	[textara Field]
-	[Select Field]
-	[Radio Field]
-	[Checkbox Field]
-	[Color Picker Field]
-	[Time Picker Field]
-	[Date Picker Field]
-	[WYSIWYG Field]
-	[Taxonomy Field]
-	[Posts Field]
-	[Reapeater Field]
+#Fields:
+[Input Field]
+[textara Field]
+Select Field]
+[Radio Field]
+[Checkbox Field]
+[Color Picker Field]
+[Time Picker Field]
+[Date Picker Field]
+[WYSIWYG Field]
+[Taxonomy Field]
+[Posts Field]
+[Reapeater Field]
 
-	[Display-Content-on-the-Front-End](https://github.com/bainternet/My-Meta-Box/wiki/Display-Content-on-the-Front-End)
+[Display-Content-on-the-Front-End](https://github.com/bainternet/My-Meta-Box/wiki/Display-Content-on-the-Front-End)
 
-    [Use class in a Theme or when you change the directory name](https://github.com/bainternet/My-Meta-Box/wiki/Use-class-in-a-Theme-or-when-you-change-the-directory-name)
+[Use class in a Theme or when you change the directory name](https://github.com/bainternet/My-Meta-Box/wiki/Use-class-in-a-Theme-or-when-you-change-the-directory-name)
  
 ##Extending the class
 
-	[Adding your own fields]
-	[Adding fields validation]
+[Adding your own fields]
+[Adding fields validation]
 
 
 ##History?
