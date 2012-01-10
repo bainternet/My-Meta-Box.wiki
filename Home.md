@@ -12,7 +12,7 @@
     
 [Simple Demo metabox usage](https://github.com/bainternet/My-Meta-Box/wiki/Useage)
 
-#Fields:
+#Fields Options and API:
 * [Input Field]
 * [textara Field]
 * Select Field]
