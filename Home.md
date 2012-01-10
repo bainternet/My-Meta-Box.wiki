@@ -10,8 +10,10 @@
 
 ##Usage:
     
-[Simple Demo metabox usage](https://github.com/bainternet/My-Meta-Box/wiki/Useage)
-
+* [Simple Demo metabox usage](https://github.com/bainternet/My-Meta-Box/wiki/Useage)
+* [Display-Content-on-the-Front-End](https://github.com/bainternet/My-Meta-Box/wiki/Display-Content-on-the-Front-End)
+* [Use class in a Theme or when you change the directory name](https://github.com/bainternet/My-Meta-Box/wiki/Use-class-in-a-Theme-or-when-you-change-the-directory-name)
+ 
 #Fields Options and API:
 * [Input Field]
 * [textara Field]
@@ -24,12 +26,8 @@
 * [WYSIWYG Field]
 * [Taxonomy Field]
 * [Posts Field]
-[Reapeater Field]
+* [Reapeater Field]
 
-[Display-Content-on-the-Front-End](https://github.com/bainternet/My-Meta-Box/wiki/Display-Content-on-the-Front-End)
-
-[Use class in a Theme or when you change the directory name](https://github.com/bainternet/My-Meta-Box/wiki/Use-class-in-a-Theme-or-when-you-change-the-directory-name)
- 
 ##Extending the class
 
 * [Adding your own fields]
