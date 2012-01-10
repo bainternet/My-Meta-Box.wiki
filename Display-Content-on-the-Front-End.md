@@ -6,4 +6,4 @@ Once you have meta boxes and meta fields set up, you can echo the information in
     echo get_post_meta($post->ID, 'your-meta-field-id', true); 
 ?>`
 
-For Field Specific options read the fields 
+For Field Specific options read the fields [Options and API](https://github.com/bainternet/My-Meta-Box/wiki)
