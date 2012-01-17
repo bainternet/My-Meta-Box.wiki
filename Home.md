@@ -19,8 +19,8 @@
 * [textara Field](https://github.com/bainternet/My-Meta-Box/wiki/Textarea-field)
 * [Select Field](https://github.com/bainternet/My-Meta-Box/wiki/Select-field)
 * [Image Field](https://github.com/bainternet/My-Meta-Box/wiki/Image-field)
-* [Radio Field]
-* [Checkbox Field]
+* [Radio Field](https://github.com/bainternet/My-Meta-Box/wiki/Radio-Field)
+* [Checkbox Field](https://github.com/bainternet/My-Meta-Box/wiki/Checkbox-field)
 * [Color Picker Field]
 * [Time Picker Field]
 * [Date Picker Field]
