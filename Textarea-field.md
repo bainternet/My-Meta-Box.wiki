@@ -1,4 +1,4 @@
-#Input Field
+#Textarea field
 
 To add an input filed to your metabox simply use the `addText` method of the metabox object:
 
