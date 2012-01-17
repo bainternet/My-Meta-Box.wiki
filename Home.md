@@ -16,7 +16,7 @@
  
 #Fields Options and API:
 * [Input Field] (https://github.com/bainternet/My-Meta-Box/wiki/Text-field)
-* [textara Field]
+* [textara Field](https://github.com/bainternet/My-Meta-Box/wiki/Textarea-field)
 * Select Field]
 * [Radio Field]
 * [Checkbox Field]

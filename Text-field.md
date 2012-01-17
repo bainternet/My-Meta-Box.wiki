@@ -1,6 +1,6 @@
 #Input Field
 
-To add an input filed to your metabox simply use the `addText` method of the metabox object:
+To add an input field to your metabox simply use the `addText` method of the metabox object:
 
     $my_meta =  new AT_Meta_Box($config);
     $my_meta->addText('text_field_id',array('name'=> 'My Text '));`
