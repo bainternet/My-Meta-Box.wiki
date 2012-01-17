@@ -15,7 +15,7 @@
 * [Use class in a Theme or when you change the directory name](https://github.com/bainternet/My-Meta-Box/wiki/Use-class-in-a-Theme-or-when-you-change-the-directory-name)
  
 #Fields Options and API:
-* [Input Field]
+* [Input Field] (https://github.com/bainternet/My-Meta-Box/wiki/Text-field)
 * [textara Field]
 * Select Field]
 * [Radio Field]
