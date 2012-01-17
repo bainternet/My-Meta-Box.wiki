@@ -7,7 +7,7 @@ To add an input filed to your metabox simply use the `addText` method of the met
 
 ### Method arguments:
 * ID : field id (string)
-* args: 
+* args: (mixed|array)
 	 *      'name' =>  field name/label, (string) optional
 	 *  	'desc' =>  field description, (string) optional
 	 *  	'std' =>   default value, (string) optional
