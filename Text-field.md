@@ -13,6 +13,8 @@ To add an input filed to your metabox simply use the `addText` method of the met
 	 *  	'std' =>   default value, (string) optional
 	 *  	'style' => custom style for field, (string) optional
 	 *  	'validate_func' => validate function name, (string) optional
+* reapeater: When adding this field to a repeater block set to true (default false)
+
 
 ### Get Field Data:
 
