@@ -8,9 +8,9 @@ To add a Taxonomy field to your metabox simply use the `addTaxonomy` method of t
 ### Method arguments:
 * ID : field id (string)
 * options: (mixed|array)
-         *      'taxonomy' =>  taxonomy name can be category,post_tag or any custom taxonomy default is category
-         *      'type' =>  how to show taxonomy? 'select' (default) or 'checkbox_list'
-         *      'args' =>  arguments to query taxonomy, see http://goo.gl/uAANN default ('hide_empty' => false) 
+	 *      'taxonomy' =>  taxonomy name can be category,post_tag or any custom taxonomy default is category (string) optional
+	 *      'type' =>  how to show taxonomy? 'select' (default) or 'checkbox_list', (string) optional
+	 *      'args' =>  arguments to query taxonomy, see http://goo.gl/uAANN default ('hide_empty' => false)  (array) optional
 * args: (mixed|array)
 	 *      'name' =>  field name/label, (string) optional
 	 *  	'desc' =>  field description, (string) optional
