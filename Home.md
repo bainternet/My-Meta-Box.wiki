@@ -27,7 +27,7 @@
 * [WYSIWYG Field](https://github.com/bainternet/My-Meta-Box/wiki/Wysiwyg-Field)
 * [Taxonomy Field](https://github.com/bainternet/My-Meta-Box/wiki/Taxonomy-Field)
 * [Posts Field](https://github.com/bainternet/My-Meta-Box/wiki/Posts-Field)
-* [Code Editor Field]
+* [Code Editor Field](https://github.com/bainternet/My-Meta-Box/wiki/Code-Editor-Field)
 * [Reapeater Field]
 
 ##Extending the class
