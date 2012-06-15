@@ -27,6 +27,7 @@
 * [WYSIWYG Field]
 * [Taxonomy Field]
 * [Posts Field]
+* [Code Editor Field]
 * [Reapeater Field]
 
 ##Extending the class
