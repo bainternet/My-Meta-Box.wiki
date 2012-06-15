@@ -21,7 +21,7 @@
 * [Image Field](https://github.com/bainternet/My-Meta-Box/wiki/Image-field)
 * [Radio Field](https://github.com/bainternet/My-Meta-Box/wiki/Radio-Field)
 * [Checkbox Field](https://github.com/bainternet/My-Meta-Box/wiki/Checkbox-field)
-* [Color Picker Field]
+* [Color Picker Field](https://github.com/bainternet/My-Meta-Box/wiki/Color-Picker-field)
 * [Time Picker Field]
 * [Date Picker Field]
 * [WYSIWYG Field]
