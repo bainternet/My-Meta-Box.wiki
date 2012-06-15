@@ -23,5 +23,5 @@ To add a Taxonomy field to your metabox simply use the `addTaxonomy` method of t
 ### Get Field Data:
 The Taxonomy field stored the selected term id in the database so to echo out the term id use: 
 
-$saved_data = get_post_meta($post->ID,'taxonomy_field_id',true);
-echo $saved_data;
+`$saved_data = get_post_meta($post->ID,'taxonomy_field_id',true);
+echo $saved_data;`
