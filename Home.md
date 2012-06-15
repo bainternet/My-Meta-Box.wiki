@@ -26,7 +26,7 @@
 * [Date Picker Field](https://github.com/bainternet/My-Meta-Box/wiki/Date-Picker-Field)
 * [WYSIWYG Field](https://github.com/bainternet/My-Meta-Box/wiki/Wysiwyg-Field)
 * [Taxonomy Field](https://github.com/bainternet/My-Meta-Box/wiki/Taxonomy-Field)
-* [Posts Field]
+* [Posts Field](https://github.com/bainternet/My-Meta-Box/wiki/Posts-Field)
 * [Code Editor Field]
 * [Reapeater Field]
 
