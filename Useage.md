@@ -34,42 +34,42 @@
 		 */
 		
 		//text field
-		$my_meta->addTextField($prefix.'text_field_id',array('name'=> 'My Text Field'));
+		$my_meta->addText($prefix.'text_field_id',array('name'=> 'My Text Field'));
 		//textarea field
-		$my_meta->addTextareaField($prefix.'textarea_field_id',array('name'=> 'My Textarea Field'));
+		$my_meta->addTextarea($prefix.'textarea_field_id',array('name'=> 'My Textarea Field'));
 		//checkbox field
-		$my_meta->addCheckboxField($prefix.'checkbox_field_id',array('name'=> 'My Checkbox Field'));
+		$my_meta->addCheckbox($prefix.'checkbox_field_id',array('name'=> 'My Checkbox Field'));
 		//select field
-		$my_meta->addSelectField($prefix.'select_field_id',array('selectkey1'=>'Select Value1','selectkey2'=>'Select Value2'),array('name'=> 'My select Field', 'std'=> array('selectkey2')));
+		$my_meta->addSelect($prefix.'select_field_id',array('selectkey1'=>'Select Value1','selectkey2'=>'Select Value2'),array('name'=> 'My select Field', 'std'=> array('selectkey2')));
 		//checkboxList
-		$my_meta->addCheckboxListField($prefix.'ch_list_field_id',array('selectkey1'=>'Select Value1','selectkey2'=>'Select Value2'),array('name'=> 'My CheckBox List Field', 'std'=> array('selectkey2')));
+		$my_meta->addCheckboxList($prefix.'ch_list_field_id',array('selectkey1'=>'Select Value1','selectkey2'=>'Select Value2'),array('name'=> 'My CheckBox List Field', 'std'=> array('selectkey2')));
 		//radio field
-		$my_meta->addRadioField($prefix.'radio_field_id',array('radiokey1'=>'Radio Value1','radiokey2'=>'Radio Value2'),array('name'=> 'My Radio Filed', 'std'=> array('radionkey2')));
+		$my_meta->addRadio($prefix.'radio_field_id',array('radiokey1'=>'Radio Value1','radiokey2'=>'Radio Value2'),array('name'=> 'My Radio Filed', 'std'=> array('radionkey2')));
 		//date field
-		$my_meta->addDateField($prefix.'date_field_id',array('name'=> 'My Date Field'));
+		$my_meta->addDate($prefix.'date_field_id',array('name'=> 'My Date Field'));
 		//Time field
-		$my_meta->addTimeField($prefix.'time_field_id',array('name'=> 'My Time Field'));
+		$my_meta->addTime($prefix.'time_field_id',array('name'=> 'My Time Field'));
 		//Color field
-		$my_meta->addColorField($prefix.'color_field_id',array('name'=> 'My Color Field'));
+		$my_meta->addColor($prefix.'color_field_id',array('name'=> 'My Color Field'));
 		//Image field
-		$my_meta->addImageField($prefix.'image_field_id',array('name'=> 'My Image Field'));
+		$my_meta->addImage($prefix.'image_field_id',array('name'=> 'My Image Field'));
 		//file upload field
-		$my_meta->addFileField($prefix.'file_field_id',array('name'=> 'My File Field'));
+		$my_meta->addFile($prefix.'file_field_id',array('name'=> 'My File Field'));
 		//wysiwyg field
-		$my_meta->addWysiwygField($prefix.'wysiwyg_field_id',array('name'=> 'My wysiwyg Editor Field'));
+		$my_meta->addWysiwyg($prefix.'wysiwyg_field_id',array('name'=> 'My wysiwyg Editor Field'));
 		//taxonomy field
-		$my_meta->addTaxonomyField($prefix.'taxonomy_field_id',array('taxonomy' => 'category'),array('name'=> 'My Taxonomy Field'));
+		$my_meta->addTaxonomy($prefix.'taxonomy_field_id',array('taxonomy' => 'category'),array('name'=> 'My Taxonomy Field'));
 		//posts field
-		$my_meta->addPostsField($prefix.'posts_field_id',array('post_type' => 'post'),array('name'=> 'My Posts Field'));
+		$my_meta->addPosts($prefix.'posts_field_id',array('post_type' => 'post'),array('name'=> 'My Posts Field'));
 		
 		/*
 		 * To Create a reapeater Block first create an array of fields
 		 * use the same functions as above but add true as a last param
 		 */
 		
-		$repeater_fields[] = $my_meta->addTextField($prefix.'text_field_id',array('name'=> 'My Text Field'),true);
-		$repeater_fields[] = $my_meta->addTextareaField($prefix.'textarea_field_id',array('name'=> 'My Textarea Field'),true);
-		$repeater_fields[] = $my_meta->addCheckboxField($prefix.'checkbox_field_id',array('name'=> 'My Checkbox Field'),true);
+		$repeater_fields[] = $my_meta->addText($prefix.'text_field_id',array('name'=> 'My Text Field'),true);
+		$repeater_fields[] = $my_meta->addTextarea($prefix.'textarea_field_id',array('name'=> 'My Textarea Field'),true);
+		$repeater_fields[] = $my_meta->addCheckbox($prefix.'checkbox_field_id',array('name'=> 'My Checkbox Field'),true);
 		
 		/*
 		 * Then just add the fields to the repeater block
