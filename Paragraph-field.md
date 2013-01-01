@@ -16,3 +16,11 @@ To add an input field to your metabox simply use the `addParagraph` method of th
 
     $saved_data = get_post_meta($post->ID,'paragraph_field_id',true);
     echo $saved_data;
+
+###Arbitrary html
+
+Any html can be added to your meta-box using `addParagraph`, for example, to add a button:
+
+```php
+$my_meta->addParagraph('button_id',array('value'=> '<input type="submit" name="publish" id="publish" class="button button-primary button-large" value="Publish" accesskey="p">'));
+```
