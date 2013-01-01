@@ -26,7 +26,7 @@ $my_meta->addRadio(
         '3' => '<img alt="Opt 3" src="images/align-center.png">',
         '4' => '<img alt="Opt 4" src="images/align-right.png">'
     ),
-    array('name'=> 'My Image Radio Filed', 'std'=> array('2'))
+    array('name'=> 'My Image Radio Field', 'std'=> array('2'))
 );
 ```
 
