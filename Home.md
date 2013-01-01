@@ -28,7 +28,8 @@
 * [Taxonomy Field](https://github.com/bainternet/My-Meta-Box/wiki/Taxonomy-Field)
 * [Posts Field](https://github.com/bainternet/My-Meta-Box/wiki/Posts-Field)
 * [Code Editor Field](https://github.com/bainternet/My-Meta-Box/wiki/Code-Editor-Field)
-* [Reapeater Field](https://github.com/bainternet/My-Meta-Box/wiki/Reapeater-Field)
+* [Repeater Field](https://github.com/bainternet/My-Meta-Box/wiki/Reapeater-Field)
+* [Paragraph Field](https://github.com/bainternet/My-Meta-Box/wiki/Paragraph-Field)
 
 ##Extending the class
 
