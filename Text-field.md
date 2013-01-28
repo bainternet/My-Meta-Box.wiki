@@ -2,8 +2,10 @@
 
 To add an input field to your metabox simply use the `addText` method of the metabox object:
 
-    $my_meta =  new AT_Meta_Box($config);
-    $my_meta->addText('text_field_id',array('name'=> 'My Text '));`
+```php
+$my_meta =  new AT_Meta_Box($config);
+$my_meta->addText('text_field_id',array('name'=> 'My Text '));
+```
 
 ### Method arguments:
 * ID : field id (string)
@@ -17,6 +19,7 @@ To add an input field to your metabox simply use the `addText` method of the met
 
 
 ### Get Field Data:
-
-    $saved_data = get_post_meta($post->ID,'text_field_id',true);
-    echo $saved_data;
+```php
+$saved_data = get_post_meta($post->ID,'text_field_id',true);
+echo $saved_data;
+```
