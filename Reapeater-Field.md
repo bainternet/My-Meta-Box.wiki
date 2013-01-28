@@ -2,11 +2,12 @@
 
 To add a Reapeater block field to your metabox first create an array of fields and then use the `addRepeaterBlock` method of the metabox object:
 
-    $my_meta =  new AT_Meta_Box($config);
-    $repeater_fields[] = $my_meta->addText('re_text_field_id',array('name'=> 'My Text '),true);
-    $repeater_fields[] = $my_meta->addTextarea('re_textarea_field_id',array('name'=> 'My Textarea '),true);
-    $my_meta->addRepeaterBlock('re_',array('inline' => true, 'name' => 'This is a Repeater Block','fields' => $repeater_fields));
-
+```php
+$my_meta =  new AT_Meta_Box($config);
+$repeater_fields[] = $my_meta->addText('re_text_field_id',array('name'=> 'My Text '),true);
+$repeater_fields[] = $my_meta->addTextarea('re_textarea_field_id',array('name'=> 'My Textarea '),true);
+$my_meta->addRepeaterBlock('re_',array('inline' => true, 'name' => 'This is a Repeater Block','fields' => $repeater_fields));
+```
 ### Method arguments:
 * **ID**: field id (string)
 * **args**: (mixed|array)
@@ -23,8 +24,10 @@ To add a Reapeater block field to your metabox first create an array of fields a
 ### Get Field Data:
 The Reapeater fields are stored the as an array in the database so to echo them out them use: 
 
-    $saved_data = get_post_meta($post->ID,'re_',true);
-    foreach ($saved_data as $arr){
-        echo $arr['re_text_field_id'];
-        echo $arr['re_textarea_field_id'];
-    }
+```php
+$saved_data = get_post_meta($post->ID,'re_',true);
+foreach ($saved_data as $arr){
+    echo $arr['re_text_field_id'];
+    echo $arr['re_textarea_field_id'];
+}
+```
