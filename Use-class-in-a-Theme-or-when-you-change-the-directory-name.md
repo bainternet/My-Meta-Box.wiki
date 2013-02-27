@@ -3,10 +3,10 @@ The class was built to be portable so it really doesn't matter if you use this i
 To use in a theme just copy the `meta-box-class` directory to your theme's root and add in your functions.php file:
 
 ```php
-    //include the main class file
-    require_once("meta-box-class/my-meta-box-class.php");
-    if (is_admin()){
-        /* 
+//include the main class file
+require_once("meta-box-class/my-meta-box-class.php");
+if (is_admin()){
+    /* 
 	 * prefix of meta keys, optional
 	 * use underscore (_) at the beginning to make keys hidden, for example $prefix = '_ba_';
 	 *  you also can make prefix empty to disable it
@@ -42,7 +42,7 @@ To use in a theme just copy the `meta-box-class` directory to your theme's root 
 	 */
 	//Finish Meta Box Decleration
 	$my_meta->Finish();
-    }
+}
 ```
 the main difference between use in a plugin or theme is to `use_with_theme` to `true`;
 
