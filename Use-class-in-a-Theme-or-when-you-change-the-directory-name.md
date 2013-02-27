@@ -3,6 +3,7 @@ The class was built to be portable so it really doesn't matter if you use this i
 To use in a theme just copy the `meta-box-class` directory to your theme's root and add in your functions.php file:
 
 ```php
+
 //include the main class file
 require_once("meta-box-class/my-meta-box-class.php");
 if (is_admin()){
@@ -38,12 +39,15 @@ if (is_admin()){
         ...
         ...
 	/*
-	 * Don't Forget to Close up the meta box decleration
-	 */
-	//Finish Meta Box Decleration
-	$my_meta->Finish();
 }
 ```
 the main difference between use in a plugin or theme is to `use_with_theme` to `true`;
 
-if you put the class in a different directory just set `use_with_theme` to the uri for that directory and you are set.
+if you put the class in a different directory just set `use_with_theme` to the uri for that directory ex:
+
+```php
+
+'use_with_theme' =>  get_stylesheet_directory_uri() .'/inc/meta-box-class'
+
+```
+.
