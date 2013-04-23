@@ -2,9 +2,10 @@
 
 To add a Date Picker field to your metabox simply use the `addDate` method of the metabox object:
 
+```php
     $my_meta =  new AT_Meta_Box($config);
     $my_meta->addDate('date_field_id',array('name'=> 'My Date'));`
-
+```
 ### Method arguments:
 * ID : field id (string)
 * args: (mixed|array)
@@ -18,6 +19,7 @@ To add a Date Picker field to your metabox simply use the `addDate` method of th
 
 
 ### Get Field Data:
-
+```php
     $saved_data = get_post_meta($post->ID,'date_field_id',true);
     echo $saved_data;
+```
