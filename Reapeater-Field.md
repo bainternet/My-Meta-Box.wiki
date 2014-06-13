@@ -1,6 +1,6 @@
-#Reapeater Field
+#Repeater Field
 
-To add a Reapeater block field to your metabox first create an array of fields and then use the `addRepeaterBlock` method of the metabox object:
+To add a Repeater block field to your metabox first create an array of fields and then use the `addRepeaterBlock` method of the metabox object:
 
 ```php
 $my_meta =  new AT_Meta_Box($config);
@@ -18,11 +18,12 @@ $my_meta->addRepeaterBlock('re_',array('inline' => true, 'name' => 'This is a Re
 	 *  	'_validate_func_' => validate function name, (string) optional
 	 *  	'_fields_' => fields to repeat (array)
 	 *  	'_inline_' => show all fields in one row (bool) optional (default false)
-* **reapeater**: When adding this field to a repeater block set to true (default false)
+	 *  	'_sortable_' => make fields sortable (bool) optional (default false)
+* **repeater**: When adding this field to a repeater block set to true (default false)
 
 
 ### Get Field Data:
-The Reapeater fields are stored the as an array in the database so to echo them out them use: 
+The Repeater fields are stored the as an array in the database so to echo them out them use: 
 
 ```php
 $saved_data = get_post_meta($post->ID,'re_',true);
