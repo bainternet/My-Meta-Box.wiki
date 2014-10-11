@@ -15,7 +15,8 @@ $my_meta->addText('text_field_id',array('name'=> 'My Text '));
 	 *  	'std' =>   default value, (string) optional
 	 *  	'style' => custom style for field, (string) optional
 	 *  	'validate_func' => validate function name, (string) optional
-* reapeater: When adding this field to a repeater block set to true (default false)
+	 *  	'class' => custom class name added to the default (at-text)
+* repeater: When adding this field to a repeater block set to true (default false)
 
 
 ### Get Field Data:
